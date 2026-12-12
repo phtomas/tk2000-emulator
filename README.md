@@ -6,7 +6,9 @@ Emulador do TK2000 para preservação, desenvolvimento de jogos, diagnóstico e 
 
 - [Código-fonte correspondente à versão 09](downloads/TK2000-Unified-09-source.zip) — pacote de fontes gerado pela compilação homologada (135.342 bytes).
 - SHA-256: `f7688dd9355ebd602b9a56b99fb329f5e7e0c8799102481191da1f4f83bef0a6`.
-- O pacote Windows já foi produzido e testado, mas o ZIP binário ainda não está publicado nesta branch. Não confundir este pacote de fontes com o executável pronto.
+- **[Pacote completo para Windows — pronto para executar](downloads/TK2000-UNIFIED-COMMUNITY-BETA1-PUBLIC.zip)** (1.601.300 bytes): executável, SDL2, firmware, fontes correspondentes, licenças e manual em português. Descompacte e execute `PUBLIC/Runtime/TK2000.exe`.
+- SHA-256 do pacote Windows: `e2b47b2311cea9e364e6a7bba7e3883905075c2c2e019ed781f525054eecf7a4`.
+- [Checksums SHA-256](downloads/SHA256SUMS).
 
 ## Recursos
 
