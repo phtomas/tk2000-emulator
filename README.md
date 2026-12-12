@@ -1,5 +1,13 @@
 # tk2000-emulator
 
+## Versão atual — TK2000 Unified 09 (Community Beta 1)
+
+A nova versão integra expansão de memória até 192 KB, Mockingboard estéreo, Disk II e ferramentas de desenvolvimento.
+
+**[Conheça a versão Unified 09](https://github.com/phtomas/tk2000-emulator/tree/community-beta1)** · **[Baixe o pacote completo para Windows](https://github.com/phtomas/tk2000-emulator/raw/community-beta1/downloads/TK2000-UNIFIED-COMMUNITY-BETA1-PUBLIC.zip)**
+
+A documentação original do emulador está preservada abaixo.
+
   TK2000 - Emulador do computador TK2000
   ------------------------------------------
 
